@@ -1,0 +1,9 @@
+{
+"employeeId":1234,
+"email":"testYantra@gmail.com",
+"phoneno":9876543213,
+"address":{"city":"Bangalore",
+           "state":"karnataka",
+          }
+"skills":["java","selenium","API"]
+}
